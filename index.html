@@ -155,14 +155,6 @@
             color: #FFFFFF;
             transform: translateY(-2px);
         }
-        .btn-ghost {
-            background: rgba(200, 169, 106, 0.12);
-            color: #C8A96A;
-        }
-        .btn-ghost:hover {
-            background: rgba(200, 169, 106, 0.22);
-            transform: translateY(-2px);
-        }
 
         /* ===== HEADER / NAV ===== */
         header {
@@ -447,13 +439,6 @@
         .section-title span {
             color: #C8A96A;
         }
-        .section-desc {
-            font-size: 1.05rem;
-            font-weight: 300;
-            color: #5A5A5A;
-            max-width: 620px;
-            line-height: 1.7;
-        }
         .section-divider {
             width: 60px;
             height: 2px;
@@ -476,22 +461,15 @@
             align-items: center;
         }
         .about-image {
-            position: relative;
             border-radius: 20px;
             overflow: hidden;
             box-shadow: 0 30px 60px rgba(0, 0, 0, 0.04);
             background: #F6F6F6;
-            width: 100%;
-            height: auto;
-            aspect-ratio: 4/5;
-            display: flex;
-            align-items: center;
-            justify-content: center;
         }
         .about-image img {
             width: 100%;
-            height: 100%;
-            object-fit: cover;
+            height: auto;
+            display: block;
             border-radius: 20px;
             transition: transform 0.6s ease;
         }
@@ -550,9 +528,10 @@
             border-color: rgba(200, 169, 106, 0.15);
         }
         .mvv-card .icon {
-            font-size: 2.2rem;
+            font-size: 2rem;
             margin-bottom: 16px;
             display: block;
+            color: #C8A96A;
         }
         .mvv-card h4 {
             font-family: 'Cormorant Garamond', serif;
@@ -593,9 +572,11 @@
             transform: translateY(-3px);
         }
         .spec-item .icon {
-            font-size: 1.8rem;
+            font-size: 1.6rem;
             margin-bottom: 8px;
             display: block;
+            color: #C8A96A;
+            font-weight: 300;
         }
         .spec-item h5 {
             font-family: 'Cormorant Garamond', serif;
@@ -639,9 +620,10 @@
             transform: scale(1.02);
             box-shadow: 0 16px 40px rgba(0, 0, 0, 0.04);
         }
-        .struct-card .emoji {
-            font-size: 2.6rem;
+        .struct-card .icon {
+            font-size: 2.2rem;
             margin-bottom: 12px;
+            color: #C8A96A;
         }
         .struct-card h5 {
             font-family: 'Cormorant Garamond', serif;
@@ -740,9 +722,10 @@
             background: #F6F6F6;
         }
         .tech-list-item .icon {
-            font-size: 1.4rem;
+            font-size: 1.3rem;
             flex-shrink: 0;
             margin-top: 2px;
+            color: #C8A96A;
         }
         .tech-list-item h5 {
             font-family: 'Cormorant Garamond', serif;
@@ -781,9 +764,10 @@
             box-shadow: 0 16px 40px rgba(0, 0, 0, 0.04);
         }
         .diff-card .icon {
-            font-size: 2.4rem;
+            font-size: 2rem;
             margin-bottom: 12px;
             display: block;
+            color: #C8A96A;
         }
         .diff-card h5 {
             font-family: 'Cormorant Garamond', serif;
@@ -875,6 +859,7 @@
             font-size: 1.2rem;
             transition: transform 0.4s ease;
             flex-shrink: 0;
+            color: #C8A96A;
         }
         .faq-item.active .faq-question .icon {
             transform: rotate(45deg);
@@ -1100,13 +1085,11 @@
             }
             .about-image {
                 aspect-ratio: auto;
-                max-height: 70vh;
-                width: 100%;
+                max-width: 100%;
             }
             .about-image img {
-                object-fit: contain;
+                width: 100%;
                 height: auto;
-                max-height: 70vh;
             }
             .mvv-grid,
             .spec-grid,
@@ -1148,8 +1131,8 @@
             .struct-card {
                 padding: 12px;
             }
-            .struct-card .emoji {
-                font-size: 2rem;
+            .struct-card .icon {
+                font-size: 1.6rem;
             }
             .struct-featured {
                 grid-column: span 2;
@@ -1200,9 +1183,6 @@
                 <a href="#estrutura">Estrutura</a>
                 <a href="#tecnologia">Tecnologia</a>
                 <a href="#diferenciais">Diferenciais</a>
-                <a href="#jornada">Jornada</a>
-                <a href="#faq">FAQ</a>
-                <a href="#blog">Blog</a>
             </nav>
             <div class="hamburger" id="hamburger" role="button" aria-label="Abrir menu" tabindex="0">
                 <span></span><span></span><span></span>
@@ -1215,7 +1195,7 @@
         <div class="hero-bg"></div>
         <div class="hero-particles" id="particles"></div>
         <div class="hero-content">
-            <div class="hero-badge">⚕️ Excelência em Embriologia</div>
+            <div class="hero-badge">◆ Excelência em Embriologia</div>
             <h1>Dando vida à <em>esperança</em></h1>
             <p class="hero-sub">
                 Cuidamos de cada história com ciência, precisão e humanidade.
@@ -1240,10 +1220,10 @@
                 <div class="about-text reveal-right">
                     <span class="section-label">Sobre a Dra.</span>
                     <h3>Dra. Taciana Araújo</h3>
-                    <div class="title-role">Embriologista · Diretora Clínica</div>
+                    <div class="title-role">Biomédica · Especialista em Embriologia</div>
                     <div class="section-divider"></div>
                     <p>
-                        A medicina da reprodução sempre foi mais que uma especialidade para a Dra. Taciana —
+                        A Biomedicina sempre foi mais que uma profissão para a Dra. Taciana —
                         é um chamado. Desde os primeiros dias no laboratório, encantou-se pela beleza da
                         vida em formação e pela ciência que torna possível o impossível.
                     </p>
@@ -1274,17 +1254,17 @@
             </div>
             <div class="mvv-grid">
                 <div class="mvv-card reveal" style="transition-delay:0.1s;">
-                    <span class="icon">🌱</span>
+                    <span class="icon">◆</span>
                     <h4>Missão</h4>
                     <p>Transformar sonhos em novas histórias através da excelência científica e do cuidado humano.</p>
                 </div>
                 <div class="mvv-card reveal" style="transition-delay:0.2s;">
-                    <span class="icon">🔭</span>
+                    <span class="icon">◆</span>
                     <h4>Visão</h4>
                     <p>Ser referência internacional em embriologia e reprodução humana, reconhecida pela inovação e acolhimento.</p>
                 </div>
                 <div class="mvv-card reveal" style="transition-delay:0.3s;">
-                    <span class="icon">💎</span>
+                    <span class="icon">◆</span>
                     <h4>Valores</h4>
                     <p>Humanização · Ética · Respeito · Tecnologia · Inovação · Excelência · Empatia</p>
                 </div>
@@ -1301,20 +1281,20 @@
                 <div class="section-divider" style="margin: 16px auto 0;"></div>
             </div>
             <div class="spec-grid">
-                <div class="spec-item reveal" style="transition-delay:0.05s;"><span class="icon">🔬</span><h5>Embriologia Clínica</h5><p>Análise e desenvolvimento embrionário</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.10s;"><span class="icon">🧬</span><h5>Fertilização In Vitro</h5><p>Técnicas avançadas de fertilização</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.15s;"><span class="icon">🧫</span><h5>ICSI</h5><p>Injeção intracitoplasmática de espermatozoides</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.20s;"><span class="icon">❄️</span><h5>Criopreservação de Óvulos</h5><p>Preservação da fertilidade feminina</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.25s;"><span class="icon">🧊</span><h5>Criopreservação de Embriões</h5><p>Congelamento seguro de embriões</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.30s;"><span class="icon">📋</span><h5>Planejamento Reprodutivo</h5><p>Orientação personalizada</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.35s;"><span class="icon">📊</span><h5>Acompanhamento Laboratorial</h5><p>Monitoramento rigoroso</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.40s;"><span class="icon">🛡️</span><h5>Preservação da Fertilidade</h5><p>Para casos oncológicos e sociais</p></div>
-                <div class="spec-item reveal" style="transition-delay:0.45s;"><span class="icon">💡</span><h5>ICSI + PGT</h5><p>Diagnóstico genético pré-implantacional</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.05s;"><span class="icon">●</span><h5>Embriologia Clínica</h5><p>Análise e desenvolvimento embrionário</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.10s;"><span class="icon">●</span><h5>Fertilização In Vitro</h5><p>Técnicas avançadas de fertilização</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.15s;"><span class="icon">●</span><h5>ICSI</h5><p>Injeção intracitoplasmática de espermatozoides</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.20s;"><span class="icon">●</span><h5>Criopreservação de Óvulos</h5><p>Preservação da fertilidade feminina</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.25s;"><span class="icon">●</span><h5>Criopreservação de Embriões</h5><p>Congelamento seguro de embriões</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.30s;"><span class="icon">●</span><h5>Planejamento Reprodutivo</h5><p>Orientação personalizada</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.35s;"><span class="icon">●</span><h5>Acompanhamento Laboratorial</h5><p>Monitoramento rigoroso</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.40s;"><span class="icon">●</span><h5>Preservação da Fertilidade</h5><p>Para casos oncológicos e sociais</p></div>
+                <div class="spec-item reveal" style="transition-delay:0.45s;"><span class="icon">●</span><h5>ICSI + PGT</h5><p>Diagnóstico genético pré-implantacional</p></div>
             </div>
         </div>
     </section>
 
-    <!-- ===== ESTRUTURA (COM ESPAÇO PARA SUA IMAGEM REAL) ===== -->
+    <!-- ===== ESTRUTURA ===== -->
     <section id="estrutura">
         <div class="container">
             <div class="text-center reveal">
@@ -1323,20 +1303,17 @@
                 <div class="section-divider" style="margin: 16px auto 0;"></div>
             </div>
             <div class="struct-gallery">
-                <!-- Card de destaque: coloque aqui sua imagem realista -->
                 <div class="struct-featured reveal" style="transition-delay:0.02s;">
                     <img src="clinica.2.jpeg" alt="Ambiente moderno e acolhedor da Aurora Fertility Center" />
-                    <!-- ⚠️ Troque "clinica-ambiente.jpg" pelo nome do arquivo da sua imagem real -->
                 </div>
-                <!-- Cards originais -->
-                <div class="struct-card reveal" style="transition-delay:0.10s;"><span class="emoji">🏛️</span><h5>Recepção</h5><p>Ambiente acolhedor e sofisticado</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.15s;"><span class="emoji">🔬</span><h5>Laboratórios</h5><p>Última geração, climatizados</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.20s;"><span class="emoji">🛋️</span><h5>Consultórios</h5><p>Elegantes e privados</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.25s;"><span class="emoji">💉</span><h5>Sala de Procedimentos</h5><p>Equipamentos de ponta</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.30s;"><span class="emoji">🌿</span><h5>Sala de Espera</h5><p>Conforto e tranquilidade</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.35s;"><span class="emoji">🌅</span><h5>Ambientes Claros</h5><p>Luz natural e madeira clara</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.40s;"><span class="emoji">🪟</span><h5>Vidro &amp; Design</h5><p>Minimalismo e transparência</p></div>
-                <div class="struct-card reveal" style="transition-delay:0.45s;"><span class="emoji">🔥</span><h5>Iluminação Quente</h5><p>Conforto visual e acolhimento</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.10s;"><span class="icon">◆</span><h5>Recepção</h5><p>Ambiente acolhedor e sofisticado</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.15s;"><span class="icon">◆</span><h5>Laboratórios</h5><p>Última geração, climatizados</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.20s;"><span class="icon">◆</span><h5>Consultórios</h5><p>Elegantes e privados</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.25s;"><span class="icon">◆</span><h5>Sala de Procedimentos</h5><p>Equipamentos de ponta</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.30s;"><span class="icon">◆</span><h5>Sala de Espera</h5><p>Conforto e tranquilidade</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.35s;"><span class="icon">◆</span><h5>Ambientes Claros</h5><p>Luz natural e madeira clara</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.40s;"><span class="icon">◆</span><h5>Vidro &amp; Design</h5><p>Minimalismo e transparência</p></div>
+                <div class="struct-card reveal" style="transition-delay:0.45s;"><span class="icon">◆</span><h5>Iluminação Quente</h5><p>Conforto visual e acolhimento</p></div>
             </div>
         </div>
     </section>
@@ -1351,23 +1328,23 @@
             </div>
             <div class="tech-grid">
                 <div class="tech-visual reveal-left">
-                    <img src="clinica.2.jpeg" alt="Laboratório moderno da Aurora Fertility Center" />
+                    <img src="site clinica.jpeg" alt="Laboratório moderno da Aurora Fertility Center" />
                     <h4>Laboratório de Excelência</h4>
                     <p>
                         Equipamentos de última geração para garantir a máxima taxa de sucesso em cada ciclo.
                     </p>
                     <div style="display:flex; justify-content:center; gap:16px; margin-top:16px; flex-wrap:wrap;">
-                        <span style="background:#F6F6F6; padding:6px 16px; border-radius:60px; font-size:0.7rem; color:#3A3A3A;">🔬 Microscopia</span>
-                        <span style="background:#F6F6F6; padding:6px 16px; border-radius:60px; font-size:0.7rem; color:#3A3A3A;">🤖 Incubadoras</span>
-                        <span style="background:#F6F6F6; padding:6px 16px; border-radius:60px; font-size:0.7rem; color:#3A3A3A;">📊 Monitoramento</span>
+                        <span style="background:#F6F6F6; padding:6px 16px; border-radius:60px; font-size:0.7rem; color:#3A3A3A;">◆ Microscopia</span>
+                        <span style="background:#F6F6F6; padding:6px 16px; border-radius:60px; font-size:0.7rem; color:#3A3A3A;">◆ Incubadoras</span>
+                        <span style="background:#F6F6F6; padding:6px 16px; border-radius:60px; font-size:0.7rem; color:#3A3A3A;">◆ Monitoramento</span>
                     </div>
                 </div>
                 <div class="reveal-right">
                     <div class="tech-list">
-                        <div class="tech-list-item"><span class="icon">🔍</span><div><h5>Microscopia de Alta Precisão</h5><p>Visualização detalhada de cada embrião</p></div></div>
-                        <div class="tech-list-item"><span class="icon">🧊</span><div><h5>Incubadoras Inteligentes</h5><p>Ambiente controlado para desenvolvimento embrionário</p></div></div>
-                        <div class="tech-list-item"><span class="icon">📈</span><div><h5>Monitoramento Embrionário</h5><p>Acompanhamento contínuo com IA</p></div></div>
-                        <div class="tech-list-item"><span class="icon">✅</span><div><h5>Controle Rigoroso de Qualidade</h5><p>Padrões internacionais de segurança</p></div></div>
+                        <div class="tech-list-item"><span class="icon">◆</span><div><h5>Microscopia de Alta Precisão</h5><p>Visualização detalhada de cada embrião</p></div></div>
+                        <div class="tech-list-item"><span class="icon">◆</span><div><h5>Incubadoras Inteligentes</h5><p>Ambiente controlado para desenvolvimento embrionário</p></div></div>
+                        <div class="tech-list-item"><span class="icon">◆</span><div><h5>Monitoramento Embrionário</h5><p>Acompanhamento contínuo com IA</p></div></div>
+                        <div class="tech-list-item"><span class="icon">◆</span><div><h5>Controle Rigoroso de Qualidade</h5><p>Padrões internacionais de segurança</p></div></div>
                     </div>
                 </div>
             </div>
@@ -1383,12 +1360,12 @@
                 <div class="section-divider" style="margin: 16px auto 0;"></div>
             </div>
             <div class="diff-grid">
-                <div class="diff-card reveal" style="transition-delay:0.05s;"><span class="icon">❤️</span><h5>Atendimento Humanizado</h5></div>
-                <div class="diff-card reveal" style="transition-delay:0.10s;"><span class="icon">⚙️</span><h5>Tecnologia de Ponta</h5></div>
-                <div class="diff-card reveal" style="transition-delay:0.15s;"><span class="icon">👩‍⚕️</span><h5>Equipe Especializada</h5></div>
-                <div class="diff-card reveal" style="transition-delay:0.20s;"><span class="icon">🏡</span><h5>Ambiente Acolhedor</h5></div>
-                <div class="diff-card reveal" style="transition-delay:0.25s;"><span class="icon">📚</span><h5>Excelência Científica</h5></div>
-                <div class="diff-card reveal" style="transition-delay:0.30s;"><span class="icon">📋</span><h5>Protocolos Personalizados</h5></div>
+                <div class="diff-card reveal" style="transition-delay:0.05s;"><span class="icon">◆</span><h5>Atendimento Humanizado</h5></div>
+                <div class="diff-card reveal" style="transition-delay:0.10s;"><span class="icon">◆</span><h5>Tecnologia de Ponta</h5></div>
+                <div class="diff-card reveal" style="transition-delay:0.15s;"><span class="icon">◆</span><h5>Equipe Especializada</h5></div>
+                <div class="diff-card reveal" style="transition-delay:0.20s;"><span class="icon">◆</span><h5>Ambiente Acolhedor</h5></div>
+                <div class="diff-card reveal" style="transition-delay:0.25s;"><span class="icon">◆</span><h5>Excelência Científica</h5></div>
+                <div class="diff-card reveal" style="transition-delay:0.30s;"><span class="icon">◆</span><h5>Protocolos Personalizados</h5></div>
             </div>
         </div>
     </section>
@@ -1479,7 +1456,7 @@
                 <div class="footer-brand">
                     <div class="logo-text">Aurora <span>Fertility</span></div>
                     <div class="tagline">“Onde a ciência encontra a esperança de novas vidas.”</div>
-                    <div class="slogan">Dra. Taciana Araújo · Embriologia e Reprodução Humana</div>
+                    <div class="slogan">Dra. Taciana Araújo · Biomédica Especialista em Embriologia</div>
                     <div class="footer-social">
                         <a href="#" aria-label="Instagram">📷</a>
                         <a href="#" aria-label="YouTube">▶️</a>
@@ -1492,10 +1469,6 @@
                     <a href="#especialidades">Especialidades</a>
                     <a href="#estrutura">Estrutura</a>
                     <a href="#tecnologia">Tecnologia</a>
-                    <a href="#diferenciais">Diferenciais</a>
-                    <a href="#jornada">Jornada</a>
-                    <a href="#faq">FAQ</a>
-                    <a href="#blog">Blog</a>
                 </div>
                 <div class="footer-col">
                     <h6>Recursos</h6>
@@ -1507,7 +1480,7 @@
             </div>
             <div class="footer-bottom">
                 <span>© 2026 Aurora Fertility Center · Todos os direitos reservados.</span>
-                <span>Desenvolvido com ❤️ e precisão.</span>
+                <span>Desenvolvido com precisão e dedicação.</span>
             </div>
         </div>
     </footer>
