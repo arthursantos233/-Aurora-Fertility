@@ -481,6 +481,8 @@
             overflow: hidden;
             box-shadow: 0 30px 60px rgba(0, 0, 0, 0.04);
             background: #F6F6F6;
+            width: 100%;
+            height: auto;
             aspect-ratio: 4/5;
             display: flex;
             align-items: center;
@@ -839,62 +841,6 @@
             margin-top: 2px;
         }
 
-        /* ===== TESTIMONIALS ===== */
-        #depoimentos {
-            background: #F6F6F6;
-        }
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 40px;
-        }
-        .testimonial-card {
-            background: #FFFFFF;
-            padding: 28px 24px;
-            border-radius: 16px;
-            border: 1px solid #F0EFEB;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.01);
-            transition: all 0.4s ease;
-        }
-        .testimonial-card:hover {
-            border-color: #C8A96A;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
-        }
-        .testimonial-card .quote {
-            font-size: 1.6rem;
-            color: #C8A96A;
-            opacity: 0.3;
-            line-height: 1;
-            margin-bottom: 4px;
-        }
-        .testimonial-card blockquote {
-            font-style: italic;
-            font-weight: 300;
-            color: #3A3A3A;
-            line-height: 1.6;
-            font-size: 0.95rem;
-        }
-        .testimonial-card .author {
-            margin-top: 16px;
-            font-weight: 500;
-            font-size: 0.85rem;
-            color: #3A3A3A;
-        }
-        .testimonial-card .author span {
-            font-weight: 300;
-            color: #999;
-            font-size: 0.75rem;
-            display: block;
-        }
-        .testimonial-note {
-            margin-top: 24px;
-            font-size: 0.75rem;
-            color: #999;
-            text-align: center;
-            font-style: italic;
-        }
-
         /* ===== FAQ ===== */
         #faq {
             background: #FFFFFF;
@@ -1095,7 +1041,6 @@
             .mvv-grid,
             .spec-grid,
             .diff-grid,
-            .testimonial-grid,
             .blog-grid {
                 grid-template-columns: 1fr 1fr;
             }
@@ -1154,12 +1099,18 @@
                 gap: 30px;
             }
             .about-image {
-                aspect-ratio: 4/3;
+                aspect-ratio: auto;
+                max-height: 70vh;
+                width: 100%;
+            }
+            .about-image img {
+                object-fit: contain;
+                height: auto;
+                max-height: 70vh;
             }
             .mvv-grid,
             .spec-grid,
             .diff-grid,
-            .testimonial-grid,
             .blog-grid {
                 grid-template-columns: 1fr;
             }
@@ -1249,6 +1200,9 @@
                 <a href="#estrutura">Estrutura</a>
                 <a href="#tecnologia">Tecnologia</a>
                 <a href="#diferenciais">Diferenciais</a>
+                <a href="#jornada">Jornada</a>
+                <a href="#faq">FAQ</a>
+                <a href="#blog">Blog</a>
             </nav>
             <div class="hamburger" id="hamburger" role="button" aria-label="Abrir menu" tabindex="0">
                 <span></span><span></span><span></span>
@@ -1371,7 +1325,7 @@
             <div class="struct-gallery">
                 <!-- Card de destaque: coloque aqui sua imagem realista -->
                 <div class="struct-featured reveal" style="transition-delay:0.02s;">
-                    <img src="clinica-ambiente.jpg" alt="Ambiente moderno e acolhedor da Aurora Fertility Center" />
+                    <img src="clinica.2.jpeg" alt="Ambiente moderno e acolhedor da Aurora Fertility Center" />
                     <!-- ⚠️ Troque "clinica-ambiente.jpg" pelo nome do arquivo da sua imagem real -->
                 </div>
                 <!-- Cards originais -->
@@ -1458,35 +1412,6 @@
         </div>
     </section>
 
-    <!-- ===== DEPOIMENTOS ===== -->
-    <section id="depoimentos">
-        <div class="container">
-            <div class="text-center reveal">
-                <span class="section-label">Depoimentos</span>
-                <h2 class="section-title">Histórias que <span>Inspiram</span></h2>
-                <div class="section-divider" style="margin: 16px auto 0;"></div>
-                <p style="font-size:0.8rem; color:#999; font-weight:300; margin-top:8px;">* Depoimentos ilustrativos</p>
-            </div>
-            <div class="testimonial-grid">
-                <div class="testimonial-card reveal" style="transition-delay:0.05s;">
-                    <div class="quote">“</div>
-                    <blockquote>A Dra. Taciana nos deu esperança quando mais precisávamos. Cada passo foi acompanhado com carinho e profissionalismo.</blockquote>
-                    <div class="author">Mariana &amp; Lucas <span>depoimento ilustrativo</span></div>
-                </div>
-                <div class="testimonial-card reveal" style="transition-delay:0.10s;">
-                    <div class="quote">“</div>
-                    <blockquote>O laboratório da Aurora é impressionante. Sentimos segurança em cada etapa. Recomendo de olhos fechados.</blockquote>
-                    <div class="author">Carla <span>depoimento ilustrativo</span></div>
-                </div>
-                <div class="testimonial-card reveal" style="transition-delay:0.15s;">
-                    <div class="quote">“</div>
-                    <blockquote>Encontramos mais que uma clínica, encontramos uma família. A humanização faz toda a diferença.</blockquote>
-                    <div class="author">Fernanda &amp; Rafael <span>depoimento ilustrativo</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- ===== FAQ ===== -->
     <section id="faq">
         <div class="container">
@@ -1567,6 +1492,10 @@
                     <a href="#especialidades">Especialidades</a>
                     <a href="#estrutura">Estrutura</a>
                     <a href="#tecnologia">Tecnologia</a>
+                    <a href="#diferenciais">Diferenciais</a>
+                    <a href="#jornada">Jornada</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#blog">Blog</a>
                 </div>
                 <div class="footer-col">
                     <h6>Recursos</h6>
